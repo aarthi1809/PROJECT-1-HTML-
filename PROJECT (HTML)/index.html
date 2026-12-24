@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mood Garden</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body { background: linear-gradient(#2b1055, #7597de); color: white; min-height: 100vh;
+           margin: 0; padding: 30px; text-align: center;
+           font-family: 'Dancing Script', cursive; font-style: italic; }
+    h1 { font-size: 60px; text-shadow: 0 0 15px pink; }
+    details { max-width: 320px; margin: 14px auto; padding: 14px; font-size: 28px;
+              border: 2px solid pink; border-radius: 40px 0 40px 0; }
+    summary { cursor: pointer; }
+    details[open] { background: white; color: #2b1055; }
+    span { font-size: 80px; }
+  </style>
+</head>
+<body>
+  <h1>My Mood Garden</h1>
+  <p style="font-size:28px">How do you feel today?</p>
+  <details name="mood"><summary>Happy</summary><span>🌻</span><p>Share your smile today.</p></details>
+  <details name="mood"><summary>Calm</summary><span>🪷</span><p>Enjoy the quiet moment.</p></details>
+  <details name="mood"><summary>Excited</summary><span>🌺</span><p>Use that energy well.</p></details>
+  <details name="mood"><summary>Tired</summary><span>🌷</span><p>Take some rest.</p></details>
+  <details name="mood"><summary>Sad</summary><span>🌼</span><p>Talk to someone you trust.</p></details>
+</body>
+</html>
